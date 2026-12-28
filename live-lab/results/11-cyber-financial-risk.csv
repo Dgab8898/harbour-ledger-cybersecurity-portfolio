@@ -1,0 +1,4 @@
+scenario,annual_incident_frequency,payment_at_risk_aud,prob_payment_loss_before,prob_payment_loss_after,unrecovered_fraction,response_cost_per_incident_aud,expected_loss_per_incident_before_aud,expected_loss_per_incident_after_aud,expected_annual_loss_before_aud,expected_annual_loss_after_excl_control_aud,expected_annual_avoided_loss_aud,annual_control_cost_aud,expected_annual_net_benefit_aud,break_even_incidents_per_year
+low,0.2,50000.00,0.10,0.03,0.60,2500.00,5500.00,3400.00,1100.00,680.00,420.00,3500.00,-3080.00,1.6667
+base,0.5,100000.00,0.20,0.04,0.70,4500.00,18500.00,7300.00,9250.00,3650.00,5600.00,3500.00,2100.00,0.3125
+high,1.0,150000.00,0.35,0.08,0.80,8000.00,50000.00,17600.00,50000.00,17600.00,32400.00,3500.00,28900.00,0.1080

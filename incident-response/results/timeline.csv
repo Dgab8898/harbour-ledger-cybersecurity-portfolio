@@ -1,0 +1,20 @@
+timestamp_utc,record_id,source_or_role,event_or_phase,subject,detail,provenance
+2027-01-15T08:53:00Z,E01,identity,sign_in,staff-02,Known device,synthetic event
+2027-01-15T08:56:00Z,E02,mail_audit,rule_change,staff-02,Routine approved sorting rule,synthetic event
+2027-01-15T09:04:00Z,E03,user_report,suspicious_message_report,staff-01,Employee reports unexpected external message; body not retained,synthetic event
+2027-01-15T09:06:00Z,E04,identity,unfamiliar_session,staff-01,Fictional risk alert; device not recognised,synthetic event
+2027-01-15T09:07:00Z,E05,mail_audit,rule_change,staff-01,Unapproved mailbox configuration change,synthetic event
+2027-01-15T09:07:00Z,IR-001,local_rule,correlated_alert,staff-01,E03; E04; E05,derived from synthetic events
+2027-01-15T09:08:00Z,E06,finance,payment_change_hold,staff-01,Unverified payee-change request held for independent verification,synthetic event
+2027-01-15T09:09:00Z,E07,identity,unfamiliar_session,staff-03,New approved workstation; separate account,synthetic event
+2027-01-15T09:10:00Z,R01,incident_coordinator,triage,case,"Open case; confirm scope, time source and preserve evidence",scripted tabletop decision
+2027-01-15T09:11:00Z,E08,service_desk,approved_device_verified,staff-03,Workstation provisioning ticket confirmed,synthetic event
+2027-01-15T09:12:00Z,R02,finance_lead,finance_safeguard,case,Hold uncertain payment; check approved supplier record using independent contact,scripted tabletop decision
+2027-01-15T09:18:00Z,R03,identity_admin,containment,case,Record approved simulated session restriction and temporary account safeguard,scripted tabletop decision
+2027-01-15T09:19:00Z,E09,finance,payment_hold_verified,staff-01,Finance records show request not released,synthetic event
+2027-01-15T09:32:00Z,R04,mail_admin,eradication,case,"Record review of mailbox rules, access grants and recovery settings; remove unauthorised changes in tabletop",scripted tabletop decision
+2027-01-15T10:00:00Z,R05,service_owner,recovery,case,Record planned restoration after controlled identity reset and review,scripted tabletop decision
+2027-01-15T10:12:00Z,E10,identity,normal_sign_in_verified,staff-01,Expected test device and additional verification,synthetic event
+2027-01-15T10:15:00Z,E11,service_desk,recovery_check_passed,staff-01,Scripted validation evidence; simulation only,synthetic event
+2027-01-15T10:15:00Z,R06,incident_coordinator,verification,case,"Record verified test sign-in, mailbox review and finance hold confirmation",scripted tabletop decision
+2027-01-15T11:00:00Z,R07,risk_owner,lessons_learned,case,"Assign access, awareness and payment-control improvements",scripted tabletop decision

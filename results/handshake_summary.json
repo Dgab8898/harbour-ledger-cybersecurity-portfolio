@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "observed_tcp_packets": 71,
+    "study_window_s": 60,
+    "unique_attempts": 24,
+    "syn_packets": 24,
+    "synack_packets": 24,
+    "ack_packets": 23,
+    "responded_flows": 24,
+    "completed_handshakes": 23,
+    "incomplete_handshakes": 1,
+    "completion_pct": 95.83
+  },
+  "degraded": {
+    "observed_tcp_packets": 219,
+    "study_window_s": 60,
+    "unique_attempts": 96,
+    "syn_packets": 96,
+    "synack_packets": 107,
+    "ack_packets": 16,
+    "responded_flows": 96,
+    "completed_handshakes": 16,
+    "incomplete_handshakes": 80,
+    "completion_pct": 16.67
+  }
+}

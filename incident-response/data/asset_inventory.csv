@@ -1,0 +1,6 @@
+asset_id,asset_description,owner,classification,scope
+A01,Fictional staff identity service,Identity administration,Synthetic,Offline audit events only
+A02,Fictional mailbox service,Mail administration,Synthetic,Offline audit events only
+A03,Simulated accounts payable process,Finance,Synthetic,Scripted payment hold only
+A04,Fictional client portal,Service owner,Synthetic,Separate network resilience module
+A05,Awareness training cohort,People and risk,Synthetic,Mock outcome records only

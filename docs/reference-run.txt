@@ -1,0 +1,53 @@
+Reference run: 23 December 2026 (generated in local execution environment)
+Python 3.12.16
+mawk 1.3.4 20250131
+git version 2.56.1
+matplotlib 3.10.8
+
+Pipeline: bash run_lab.sh using Python 3.12.16
+Created offline PCAP fixtures: baseline.pcap, degraded.pcap
+{
+  "baseline": {
+    "observed_tcp_packets": 71,
+    "study_window_s": 60,
+    "unique_attempts": 24,
+    "syn_packets": 24,
+    "synack_packets": 24,
+    "ack_packets": 23,
+    "responded_flows": 24,
+    "completed_handshakes": 23,
+    "incomplete_handshakes": 1,
+    "completion_pct": 95.83
+  },
+  "degraded": {
+    "observed_tcp_packets": 219,
+    "study_window_s": 60,
+    "unique_attempts": 96,
+    "syn_packets": 96,
+    "synack_packets": 107,
+    "ack_packets": 16,
+    "responded_flows": 96,
+    "completed_handshakes": 16,
+    "incomplete_handshakes": 80,
+    "completion_pct": 16.67
+  }
+}
+Created two modeled four-node traces
+Matched 60; skipped 0 ambiguous/unmatched sends
+Matched 60; skipped 0 ambiguous/unmatched sends
+test_awk_rejects_duplicate_pairs (test_lab.TestLab.test_awk_rejects_duplicate_pairs) ... ok
+test_handshake_counts (test_lab.TestLab.test_handshake_counts) ... ok
+test_ipv4_tcp_checksums (test_lab.TestLab.test_ipv4_tcp_checksums) ... ok
+test_rtt (test_lab.TestLab.test_rtt) ... ok
+test_trace_order_and_flow (test_lab.TestLab.test_trace_order_and_flow) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+OK
+
+Baseline and busy summary CSVs:
+samples,min_ms,mean_ms,max_ms
+60,57.540000,57.540000,57.540000
+samples,min_ms,mean_ms,max_ms
+60,57.540000,229.165000,757.540000

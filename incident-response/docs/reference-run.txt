@@ -1,0 +1,30 @@
+{
+  "note": "Elapsed times describe fictional scripted events, not actual incident performance.",
+  "alerts": 1,
+  "first_observation_to_detection_min": 3.0,
+  "detection_to_triage_min": 3.0,
+  "detection_to_containment_min": 11.0,
+  "detection_to_eradication_min": 25.0,
+  "detection_to_recovery_min": 53.0,
+  "detection_to_verification_min": 68.0,
+  "awareness": {
+    "synthetic_delivered": 12,
+    "viewed_mock": 8,
+    "interacted_mock": 3,
+    "reported_mock": 6,
+    "viewed_pct": 66.67,
+    "interaction_pct": 25.0,
+    "reporting_pct": 50.0
+  }
+}
+test_authorised_change_does_not_alert (test_incident.IncidentTest.test_authorised_change_does_not_alert) ... ok
+test_evidence_manifest (test_incident.IncidentTest.test_evidence_manifest) ... ok
+test_outside_window_does_not_alert (test_incident.IncidentTest.test_outside_window_does_not_alert) ... ok
+test_reference_alert (test_incident.IncidentTest.test_reference_alert) ... ok
+test_timeline_and_metrics (test_incident.IncidentTest.test_timeline_and_metrics) ... ok
+test_unrelated_session_does_not_alert (test_incident.IncidentTest.test_unrelated_session_does_not_alert) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

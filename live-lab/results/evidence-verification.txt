@@ -1,0 +1,3 @@
+At assembly, 8/8 private network evidence hashes and 3/3 private email evidence hashes matched their manifests.
+Raw evidence and its private manifest are retained outside this repository.
+Hash consistency does not establish source authenticity or independent chain of custody.

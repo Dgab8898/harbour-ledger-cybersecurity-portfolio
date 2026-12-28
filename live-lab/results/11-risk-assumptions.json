@@ -1,0 +1,41 @@
+{
+  "currency": "AUD",
+  "assumption_note": "Illustrative inputs only; no observed fraud or actual business loss.",
+  "annual_control_cost_aud": "3500",
+  "fraud_scenarios": [
+    {
+      "scenario": "low",
+      "annual_incidents": "0.2",
+      "payment_at_risk_aud": "50000",
+      "prob_payment_loss_before": "0.10",
+      "prob_payment_loss_after": "0.03",
+      "unrecovered_fraction": "0.60",
+      "response_cost_per_incident_aud": "2500"
+    },
+    {
+      "scenario": "base",
+      "annual_incidents": "0.5",
+      "payment_at_risk_aud": "100000",
+      "prob_payment_loss_before": "0.20",
+      "prob_payment_loss_after": "0.04",
+      "unrecovered_fraction": "0.70",
+      "response_cost_per_incident_aud": "4500"
+    },
+    {
+      "scenario": "high",
+      "annual_incidents": "1.0",
+      "payment_at_risk_aud": "150000",
+      "prob_payment_loss_before": "0.35",
+      "prob_payment_loss_after": "0.08",
+      "unrecovered_fraction": "0.80",
+      "response_cost_per_incident_aud": "8000"
+    }
+  ],
+  "latency": {
+    "affected_staff": "20",
+    "requests_per_staff_per_day": "100",
+    "degraded_workdays_per_year": "10",
+    "loaded_labour_rate_aud_per_hour": "75",
+    "fraction_of_delay_that_is_productive_time_lost": "0.50"
+  }
+}

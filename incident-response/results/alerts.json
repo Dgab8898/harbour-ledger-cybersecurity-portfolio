@@ -1,0 +1,17 @@
+[
+  {
+    "alert_id": "IR-001",
+    "account": "staff-01",
+    "session_id": "sim-case-1",
+    "detected_at_utc": "2027-01-15T09:07:00Z",
+    "first_observed_at_utc": "2027-01-15T09:04:00Z",
+    "evidence_event_ids": [
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "priority": "HIGH",
+    "confidence": "triage hypothesis; investigate",
+    "finding": "Correlated report, unfamiliar session and unapproved mailbox change"
+  }
+]

@@ -1,0 +1,8 @@
+Extracted passing test lines from the local execution log. Fictional tabletop.
+test_authorised_change_does_not_alert (test_incident.IncidentTest.test_authorised_change_does_not_alert) ... ok
+test_evidence_manifest (test_incident.IncidentTest.test_evidence_manifest) ... ok
+test_outside_window_does_not_alert (test_incident.IncidentTest.test_outside_window_does_not_alert) ... ok
+test_reference_alert (test_incident.IncidentTest.test_reference_alert) ... ok
+test_timeline_and_metrics (test_incident.IncidentTest.test_timeline_and_metrics) ... ok
+test_unrelated_session_does_not_alert (test_incident.IncidentTest.test_unrelated_session_does_not_alert) ... ok
+Ran 6 tests — OK

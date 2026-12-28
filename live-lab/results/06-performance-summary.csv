@@ -1,0 +1,4 @@
+condition,packets_sent,packets_received,packet_loss_pct,rtt_min_ms,rtt_avg_ms,rtt_max_ms,rtt_mdev_ms,http_status,tcp_connect_ms,http_total_ms,ping_source,http_source
+baseline,20,20,0.0,0.687,1.515,3.593,0.603,200,2.387,9.754,03-network-baseline.txt,03-http-baseline.txt
+degraded_100ms,20,20,0.0,101.037,101.566,102.3,0.323,200,102.153,307.005,04-latency-100ms.txt,04-http-100ms.txt
+recovered,20,20,0.0,0.85,1.339,1.898,0.313,200,2.332,9.54,05-network-recovery.txt,05-http-recovery.txt

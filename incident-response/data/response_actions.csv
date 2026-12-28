@@ -1,0 +1,8 @@
+timestamp_utc,phase,role,tabletop_decision,status
+2027-01-15T09:10:00Z,triage,incident_coordinator,"Open case; confirm scope, time source and preserve evidence",scripted
+2027-01-15T09:12:00Z,finance_safeguard,finance_lead,Hold uncertain payment; check approved supplier record using independent contact,scripted
+2027-01-15T09:18:00Z,containment,identity_admin,Record approved simulated session restriction and temporary account safeguard,scripted
+2027-01-15T09:32:00Z,eradication,mail_admin,"Record review of mailbox rules, access grants and recovery settings; remove unauthorised changes in tabletop",scripted
+2027-01-15T10:00:00Z,recovery,service_owner,Record planned restoration after controlled identity reset and review,scripted
+2027-01-15T10:15:00Z,verification,incident_coordinator,"Record verified test sign-in, mailbox review and finance hold confirmation",scripted
+2027-01-15T11:00:00Z,lessons_learned,risk_owner,"Assign access, awareness and payment-control improvements",scripted

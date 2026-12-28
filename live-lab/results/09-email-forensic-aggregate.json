@@ -1,0 +1,12 @@
+{
+  "scope": "Two controlled benign local MailHog submissions; not an attack or production incident.",
+  "messages_examined": 2,
+  "raw_evidence_hashes_verified": 3,
+  "matching_sender_recipient_subject_body": true,
+  "distinct_message_ids": true,
+  "ids_found_in_mailhog_index": 2,
+  "attachment_count": 0,
+  "http_url_count_in_decoded_body": 0,
+  "messages_with_authentication_results": 0,
+  "limitations": "Claimed headers do not authenticate identities. Raw messages and identifiers are retained privately."
+}

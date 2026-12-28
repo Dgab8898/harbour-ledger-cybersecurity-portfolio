@@ -1,0 +1,21 @@
+HARBOUR LEDGER | FINANCIAL CYBER RISK MODEL (AUD)
+Illustrative assumptions only; no observed fraud or actual business loss.
+Fraud loss = incident frequency x (response cost + payment at risk x probability of loss x unrecovered fraction).
+Post-control loss excludes control cost; net benefit deducts the assumed annual control cost.
+Frequency, recovery fraction and per-incident response costs are held constant across before/after comparisons.
+
+Scenario  Annual before   Annual after   Avoided loss    Net benefit
+low            1,100.00         680.00         420.00      -3,080.00
+base           9,250.00       3,650.00       5,600.00       2,100.00
+high          50,000.00      17,600.00      32,400.00      28,900.00
+
+Separate productivity illustration (do not add to fraud model without checking overlap):
+Observed HTTP incremental latency: 297.251 ms
+Assumed affected requests: 20000
+Illustrative productive hours lost: 0.8257
+Illustrative productivity cost: AUD 61.93
+
+The lab measured individual HTTP requests, not real staff waiting time.
+The financial inputs are unvalidated scenarios rather than estimated probability distributions.
+No guaranteed savings, real compromise, actual loss or return is claimed.
+Replace assumptions with verified business data before using the model in a decision.

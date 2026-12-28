@@ -1,0 +1,8 @@
+{
+  "observed_baseline_http_ms": "9.754",
+  "observed_degraded_http_ms": "307.005",
+  "observed_incremental_http_ms": "297.251",
+  "assumed_total_requests_during_degraded_period": "20000",
+  "estimated_lost_productive_hours": "0.8257",
+  "illustrative_productivity_cost_aud": "61.93"
+}
